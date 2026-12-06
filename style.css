@@ -34,3 +34,50 @@ body{background:white}.header{background:rgba(255,255,255,.98)}
 .affiliation-group{background:#fff;border-block:1px solid #cbd8c7}.affiliation{border:0;background:#fff;padding:27px 0 23px}.sponsor-strip{background:#fff;border:0;padding:23px 0 28px}.sponsor-inner{border-top:1px solid #dbe3d7;padding-top:22px}.affiliate-inner,.sponsor-inner{grid-template-columns:190px 1fr}.logos>div img,.logos>div img:nth-child(1){height:67px}.sponsor-logo{height:78px;border:0;padding:7px;background:transparent;margin:0}.sponsor-logo img{max-width:132px}.sponsor-note{color:#59665c}.sponsor-names{gap:16px}.sponsor-item small{font-size:11px}.sponsor-item strong{font-size:13px}
 @media(max-width:950px){.section{padding-block:60px}.research{padding-bottom:0}.research-publications{padding-block:48px}.hero{min-height:0}.affiliate-inner,.sponsor-inner{grid-template-columns:150px 1fr}}
 @media(max-width:700px){.section{padding-block:48px}.research{padding-bottom:0}.research-publications{margin-top:40px;padding-block:42px}.hero{padding-bottom:38px}.section-heading{margin-bottom:24px}.affiliate-inner,.sponsor-inner{grid-template-columns:1fr;gap:14px}.logos>div img,.logos>div img:nth-child(1){height:52px}.sponsor-note{grid-column:1}.sponsor-strip{padding-top:0}.sponsor-logo{height:66px}.education-section{padding-block:44px}.sponsor-names{gap:18px}}
+/* Refined affiliation layout */
+.affiliate-inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  text-align: center;
+  gap: 14px;
+}
+
+.affiliate-inner p br {
+  display: none;
+}
+
+.logos {
+  justify-content: center;
+  gap: clamp(16px, 4vw, 40px);
+  max-width: 550px;
+  width: 100%;
+  margin: auto;
+}
+
+.logos > div {
+  min-width: 0;
+  flex: 1;
+  gap: 4px;
+}
+
+/* Degree styling */
+.hero h1 .degree {
+  font-size: 1em;
+  color: #987000;
+  letter-spacing: inherit;
+}
+
+/* More compact About Me heading */
+.about-grid h2 {
+  font-size: clamp(25px, 2.3vw, 32px);
+  line-height: 1.25;
+}
+
+/* Readable focus indicators */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #987000;
+  outline-offset: 4px;
+}
+
