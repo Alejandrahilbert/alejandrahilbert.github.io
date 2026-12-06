@@ -225,3 +225,33 @@ summary:focus-visible {
   .hero-art .hero-spark { width: 42px; height: 42px; max-width: 42px; max-height: 42px; top: 0; right: 1px; }
   .portrait-frame img { object-position: 43% 50%; }
 }
+
+/* Research card hierarchy and balanced portrait decoration */
+.project-body .project-subheading {
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--forest);
+  margin: 18px 0 8px;
+}
+.project-body h3 + .project-subheading { margin-top: 14px; }
+.project-body .project-result { margin-bottom: 16px; }
+.project-body p:not(.eyebrow), .project-body .contributions, .project-body .contributions li {
+  font-size: 15px;
+  line-height: 1.65;
+  font-weight: 400;
+  font-family: var(--font);
+}
+.hero-art { padding: 22px 48px 39px 10px; }
+.hero-art .orbit { width: 184px; height: 152px; right: 0; bottom: 0; background-size: 12px 12px; }
+.hero-art .hero-spark { right: 30px; }
+.portrait-frame { position: relative; z-index: 0; }
+.skill-icon svg { display: block; width: 24px; height: 24px; max-width: 24px; max-height: 24px; }
+@media (max-width: 700px) {
+  .hero-art { padding: 15px 31px 32px 7px; }
+  .hero-art .orbit { width: 138px; height: 116px; right: 0; bottom: 0; }
+  .hero-art .hero-spark { right: 20px; }
+  .portrait-frame { box-shadow: 9px 9px 0 #dbe6d4; }
+}
