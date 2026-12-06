@@ -255,3 +255,53 @@ summary:focus-visible {
   .hero-art .hero-spark { right: 20px; }
   .portrait-frame { box-shadow: 9px 9px 0 #dbe6d4; }
 }
+
+/* Clear link affordances, readable labels and keyboard focus */
+a.text-link, footer a, .nav nav a:not(.nav-cta) {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  text-decoration-thickness: 1.5px;
+}
+a.text-link { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; line-height: 1.5; padding-block: 5px; margin-top: 8px; }
+span.text-link.plain-link { text-decoration: none; color: var(--muted); }
+a.text-link:hover, footer a:hover, .nav nav a:not(.nav-cta):hover { text-decoration-thickness: 3px; }
+.nav nav a:not(.nav-cta) { display: inline-flex; align-items: center; min-height: 44px; }
+.btn, .nav-cta, .menu { min-height: 44px; }
+.nav-cta { display: inline-flex; align-items: center; justify-content: center; }
+.contact .contact-links { display: grid; gap: 12px; min-width: 0; }
+.contact .contact-links a.contact-link {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 14px;
+  padding: 14px 16px;
+  min-height: 72px;
+  border: 1px solid #b6c9b9;
+  border-radius: 14px;
+  color: #fff;
+  background: #315b44;
+  text-decoration: none;
+}
+.contact-link > svg { flex: 0 0 24px; color: #f5d65d; width: 24px; height: 24px; }
+.contact-link-copy { min-width: 0; }
+.contact .contact-link-copy strong { display: block; color: #fff; font-size: 15px; font-weight: 600; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: .2em; overflow-wrap: anywhere; }
+.contact .contact-link-copy span { display: block; color: #e4ebdf; font-size: 13px; font-weight: 400; line-height: 1.5; overflow-wrap: anywhere; margin-top: 4px; }
+.contact .contact-links a.contact-link:hover { background: #3b664e; text-decoration: none; }
+.contact .contact-links a.contact-link:hover strong { text-decoration-thickness: 3px; }
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 3px solid #183a2a;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px #fff;
+}
+.contact a:focus-visible, footer a:focus-visible {
+  outline: 3px solid #f5d65d;
+  outline-offset: 4px;
+  box-shadow: 0 0 0 2px #183a2a;
+}
+footer a { display: inline-flex; align-items: center; min-height: 44px; }
+footer .shell { align-items: center; }
+@media (forced-colors: active) {
+  a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid Highlight; box-shadow: none; }
+  .contact .contact-links a.contact-link { border-color: LinkText; }
+}
