@@ -186,3 +186,42 @@ summary:focus-visible {
 .glance-card:last-child .glance-pills li { background: #fff3be; border-color: #e5d391; }
 .hero-art .spark { display: none; }
 @media (max-width: 900px) { .glance-grid { grid-template-columns: minmax(0,1fr); } .glance-card { padding: 20px; } }
+
+/* Portrait framing, decorative star and consistent project typography */
+.hero-art .hero-spark {
+  position: absolute;
+  display: block;
+  width: 56px;
+  height: 56px;
+  max-width: 56px;
+  max-height: 56px;
+  right: 0;
+  top: 0;
+  color: var(--forest);
+  transform: rotate(-12deg);
+  pointer-events: none;
+  z-index: 2;
+}
+.portrait-frame img { object-fit: cover; object-position: 43% 50%; }
+.project-body { font-family: var(--font); }
+.project-body p:not(.eyebrow),
+.project-body .contributions,
+.project-body .contributions li {
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.project-body .contribution-heading {
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 600;
+  margin-top: 18px;
+}
+.project-body .contributions { margin-block: 9px 18px; }
+@media (max-width: 700px) {
+  .hero-art .hero-spark { width: 42px; height: 42px; max-width: 42px; max-height: 42px; top: 0; right: 1px; }
+  .portrait-frame img { object-position: 43% 50%; }
+}
