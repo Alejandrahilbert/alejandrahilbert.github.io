@@ -305,3 +305,14 @@ footer .shell { align-items: center; }
   a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid Highlight; box-shadow: none; }
   .contact .contact-links a.contact-link { border-color: LinkText; }
 }
+
+/* Friendly introduction, secondary to the main name heading. */
+.hero-copy .hero-greeting {
+  font-family: var(--font);
+  font-size: clamp(22px, 2.1vw, 28px);
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--forest);
+  margin: 0 0 10px;
+  letter-spacing: -.02em;
+}
