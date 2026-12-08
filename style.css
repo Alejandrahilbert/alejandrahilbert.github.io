@@ -316,3 +316,6 @@ footer .shell { align-items: center; }
   margin: 0 0 10px;
   letter-spacing: -.02em;
 }
+
+/* Keep additional skills within the original overview card dimensions. */
+.glance-card .glance-pills li[hidden] { display: none; }
